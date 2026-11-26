@@ -80,7 +80,7 @@ label: Wrap-up
 - ty: type checking, as a third check
 - Skills and prompting tips for Copilot
 - `exercises/ai` in the course repository
-- See the backup slides
+- See the AI backup slides
 
 </DmColumn>
 <DmColumn header="Read more" tone="violet" divider>
@@ -94,7 +94,7 @@ label: Wrap-up
 </DmColumns>
 
 <!--
-The first column is the homework that matters: one real script, three real tests. A test suite starts with one test. The middle column is what we left out of today to keep the pace: type checking with ty, and working with Copilot through skills and specific prompts. Show the backup slides if there is time, otherwise point to them and to the optional exercise in exercises/ai. All material stays available: the course repository, the slides as PDF, and their own bench repository on Azure DevOps for as long as the organisation exists.
+The first column is the homework that matters: one real script, three real tests. A test suite starts with one test. The middle column is what we left out of today to keep the pace: type checking with ty, and working with Copilot through skills and specific prompts. ty has no slides: point to its documentation (docs.astral.sh/ty). Show the AI backup slides if there is time, otherwise point to them and to the optional exercise in exercises/ai. All material stays available: the course repository, the slides as PDF, and their own bench repository on Azure DevOps for as long as the organisation exists.
 -->
 
 ---

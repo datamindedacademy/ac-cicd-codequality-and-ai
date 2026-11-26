@@ -30,7 +30,7 @@ From the trainer of day 1:
 | 14:30 | Break | |
 | 14:45 | Pull requests, branch policies and pipelines: exercises 01 and 02 | slides part 08, `exercises/pipelines` |
 | 16:15 | Wrap-up | slides part 09 |
-| | Backup if there is time: skills, context and prompting; ty and mocks | slides parts 10, 11, `exercises/ai` |
+| | Backup if there is time: context engineering, skills and prompting | slides part 10, `exercises/ai` |
 
 The morning is tight: the code-quality block has 45 minutes for the bench project setup and two exercises. Pre-commit exercise 02 may finish right after lunch. Make sure everybody has the bench project in their repository before lunch: everything in the afternoon builds on it.
 
