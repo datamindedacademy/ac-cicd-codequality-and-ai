@@ -4,7 +4,7 @@ Not part of the planned day. Do this when you are ahead, or after the training. 
 
 ## Goal
 
-Write an agent skill for a process in your work that does not fit in a script, and use it with Copilot on the bench project.
+Use Copilot on the bench project with the right context: a skill for a recurring task, and a spec with tests for a new feature. Then write a skill for a process from your own work.
 
 ## Why this matters
 
@@ -18,6 +18,8 @@ Some work is a process, not a calculation: add a unit the way the team agreed, p
 - An **agent skill** is a folder with a `SKILL.md` file: a name, a description, and step-by-step instructions. Only the name and the description are in the context all the time. The agent loads the rest when a request matches the description. So the description decides when the skill is used.
 - In VS Code and the Copilot CLI, the skills of a project live in `.github/skills/<skill-name>/SKILL.md`. Your VS Code version may need agent skills switched on in the settings: search for "skills".
 - `example-skill/add-unit/SKILL.md` in this folder is a complete example for the bench project.
+- A prompt alone leaves gaps, and an agent fills every gap with a guess, without telling you. A **spec** (what exactly should happen) and **tests written before the code** leave nothing to guess, and define "done" as something a machine can check.
+- One task per chat. When a chat goes wrong, start a new one with a better first message instead of correcting it ten times.
 
 ## Tasks
 
@@ -27,7 +29,20 @@ Copy `example-skill/add-unit` to `.github/skills/add-unit` in your `bench-projec
 
 Result: a pull request that adds MPa, with tests, that passes the pipeline. You read the diff before you complete it.
 
-### Task 2: your own skill
+### Task 2: prompt only, or spec and tests first
+
+Build the same small feature twice with Copilot in agent mode: `summarize` in `readings.py` also returns the standard deviation of the values, under the key `"std"`.
+
+1. **Prompt only.** On a branch `std-prompt`, in a new chat, ask only: "Add the standard deviation to summarize." Commit what it made.
+2. **Spec and tests first.** Go back to `main` and make a branch `std-spec`. Decide the spec yourself: sample or population standard deviation, rounded like the other values, and what one value and an empty list give. Write the tests for it in `tests/test_readings.py` and see them fail. Then, in a new chat, ask Copilot to make those tests pass without changing them or any other test.
+
+Compare the two branches with `git diff std-prompt std-spec`. Which choices did Copilot make for you in the first version, without saying so? Did it add tests in the first version, and do they check anything you would call a specification?
+
+Result: two branches with the same feature, and a list of the differences between them, each with who decided it: you or Copilot.
+
+### Task 3: your own skill
+
+This one is much harder.
 
 Pick a process from your own work that you explain to new colleagues more than once. Write a `SKILL.md` for it: a description that says when to use it, and numbered steps that a new colleague could follow too. Then ask Copilot for that task in two different ways, and check that it picks up the skill both times.
 
