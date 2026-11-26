@@ -160,5 +160,3 @@ git branch -d feature/<name>-<topic>      7. delete the branch on your laptop
 git push origin --delete feature/<name>-<topic>   8. and on the remote (if you pushed it)
 git fetch --prune                         9. forget remote branches deleted by others
 ```
-
-This afternoon a pull request takes the place of steps 4 to 6.

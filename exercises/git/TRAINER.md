@@ -15,10 +15,6 @@ How Atlas Copco accounts get into the Dataminded Academy organisation is **still
 
 Do not assume this works until one Atlas Copco account has cloned and pushed from a managed laptop.
 
-## Open item: shared repositories with the afternoon
-
-Agree with the trainer of the pipelines part whether the afternoon reuses these training repositories. If it does, the branch policy on `main` (pull requests, reviewers, build validation) must go on only after 11:15: exercise 5 pushes directly to `main`. If the afternoon uses its own repositories, nothing changes here.
-
 ## 1. Prepare Azure DevOps (about 30 minutes, a few days before)
 
 ### Project and repositories
@@ -27,8 +23,6 @@ Agree with the trainer of the pipelines part whether the afternoon reuses these 
 2. Create **one repository per group** under **Repos**, with the repository dropdown at the top and the option to create a new repository (for example `training-repo-group-a`). Keep groups to about 10 to 15 people: everyone pushes to the same `main` in exercise 5, and more people means more rejected pushes in a row.
 3. When you create each repository, leave the README and `.gitignore` options off. An empty repository is easiest to seed.
 4. The default branch must be `main`. New repositories use `main` unless the organisation changed the default branch name. The first push below creates it.
-
-The pytest and Azure Pipelines part later in the day may use its own repositories. If it reuses these, agree with that trainer when the branch policy on `main` goes on: not before 11:15, because the morning pushes directly to `main`.
 
 ### Access
 
@@ -45,8 +39,6 @@ The morning block has **no branch policy** on `main`. In exercise 5 participants
 Under **Repos > Branches**, open the menu (**...**) next to `main`, choose **Branch policies** and check that nothing is turned on. Under Project settings > Repositories > the repository > Security, check that the group **Contributors** has **Contribute** and **Create branch** allowed, and **Force push (rewrite history, delete branches and lock branches)** not set. Without force push, nobody can rewrite `main`. Participants can still delete the branches they created themselves, which exercise 5 needs.
 
 Test it: with a participant-level account (Contributor, not an administrator), make a branch, commit, merge it into `main` and run `git push`. It must be accepted. Then run `git push origin --delete <that branch>`: also accepted. Push a commit to `main` from a second clone first, and check that the push from the first clone is refused with `(fetch first)`.
-
-If the afternoon reuses these repositories, the branch policy goes on after 11:15 (see the root TRAINER.md and the pipelines material).
 
 ## 2. Seed content for the training repository
 
@@ -134,10 +126,10 @@ Exercises 1 to 5 have three tasks each. Each task states a result. There are no 
 
 **If it runs late**, in this order:
 
-1. Drop the branching models slides. Say one sentence: short branches merged into `main` quickly, which is what they just did, and this afternoon a pull request goes on top.
+1. Drop the branching models slides. Say one sentence: short branches merged into `main` quickly, which is what they just did.
 2. Do the merge conflict of exercise 3 (task 2) as a trainer demo on your screen instead of hands-on. Keep task 1 (branch, commit, fast-forward merge) as an exercise.
 3. Shorten the exercise 6 demo to one commit in the Source Control view, or skip it and point to the README.
-4. Never drop exercises 4 and 5: they reach the end goal (clone, branch, commit, push, merge into `main`, pull), and the pull requests of the afternoon build on them. If time is short in exercise 5, keep task 1 and do task 2 (clean up) as a demo.
+4. Never drop exercises 4 and 5: they reach the end goal (clone, branch, commit, push, merge into `main`, pull). If time is short in exercise 5, keep task 1 and do task 2 (clean up) as a demo.
 
 If it runs very late, do not eat into the next block. Cut the last task of every exercise first.
 

@@ -58,9 +58,9 @@ This one is much harder.
 
 Test `summarize_folder` on a folder with your `sample_log`, a second log, and a file `notes.txt` with one line of text, as an operator might leave next to the logs. Check the complete result for one log, and which logs are in the result.
 
-Your test finds a bug. Fix it in `logs.py`. Then add a test for an empty folder. Merge `add-tests` into `main` from the command line and push `main`.
+Your test finds a bug. Fix it in `logs.py`. Then add a test for an empty folder, and commit.
 
-Result: all tests green, and `main` on Azure DevOps has your tests and your three fixes.
+Result: all tests green, and `git log --oneline` shows your tests and your three fixes.
 
 ## Open question
 

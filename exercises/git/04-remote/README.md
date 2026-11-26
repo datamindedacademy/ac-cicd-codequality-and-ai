@@ -92,7 +92,7 @@ branch 'feature/anna-intro' set up to track 'origin/feature/anna-intro'.
 
 `git status` says `Your branch is up to date with 'origin/feature/anna-intro'`, and `git branch -a` lists `remotes/origin/feature/anna-intro`.
 
-Azure Repos may offer to create a pull request for your new branch, for example in a banner on the **Repos > Files** page. Ignore it: this morning you merge on the command line, and pull requests come this afternoon.
+Azure Repos may offer to create a pull request for your new branch, for example in a banner on the **Repos > Files** page. Ignore it: in this block you merge on the command line.
 
 ### Task 3: The remote moved while you were committing
 

@@ -2,7 +2,7 @@
 
 Day 3, part 2: unit tests with pytest.
 
-All exercises work on one small project: `bench`, helpers for the readings and logs of a (fictional) compressor test bench. You put it in your own repository on Azure DevOps this morning. Its tests run in a pipeline in the last part of the day.
+All exercises work on one small project: `bench`, helpers for the readings and logs of a (fictional) compressor test bench. You set it up this morning. Its tests run in a pipeline in the last part of the day.
 
 By the end you can: write a unit test for an existing function, run the test suite, and read what a failing test tells you.
 
@@ -14,18 +14,9 @@ By the end you can: write a unit test for an existing function, run the test sui
 
 ## Before you start
 
-You need your `bench-project` repository from the morning, with the ruff and pre-commit changes merged into `main`. If you did not get that far, follow "Before you start" in `exercises/code-quality/README.md` first, and copy `pyproject.toml` and `.pre-commit-config.yaml` from `solutions/bench-project/` of the course repository.
+You need your local `bench-project` from this morning, with the ruff changes committed. If you did not get that far, follow "Before you start" in `exercises/code-quality/README.md` first, and copy `pyproject.toml` and `.pre-commit-config.yaml` from `solutions/bench-project/` of the course repository.
 
-Start from an up-to-date `main` on a new branch for your tests. Commit after each task, and push at the end of each exercise:
-
-```powershell
-cd $HOME\bench-project
-git switch main
-git pull
-git switch -c add-tests
-```
-
-Your pre-commit hooks run on every commit, so your test files get linted and formatted too.
+Work on `main` in `bench-project`, and commit after each task. Your pre-commit hooks run on every commit, so your test files get linted and formatted too.
 
 ## How an exercise works
 
