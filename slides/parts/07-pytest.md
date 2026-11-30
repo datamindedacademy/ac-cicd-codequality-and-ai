@@ -5,7 +5,7 @@ layout: section
 # Unit tests with <span class="dm-accent">pytest</span>
 
 <!--
-Three rounds of a few slides and an exercise: first tests, parametrize, fixtures. Everything happens in the bench project that participants pushed to their own repository this morning.
+Three rounds of a few slides and an exercise: first tests, parametrize, fixtures. Everything happens in the local bench project that participants set up this morning.
 -->
 
 ---
@@ -210,7 +210,7 @@ layout: statement
 </style>
 
 <!--
-About 25 minutes. Everybody starts from an up-to-date main of their bench-<name> repository from this morning, on a branch add-tests (see "Before you start" in exercises/pytest/README.md). Their pre-commit hooks now lint and format the test files too. Then task 1 and 2. Walk around during task 2 and ask people what the docstring of classify says before they look at the code. Task 3 is for the fast ones.
+About 25 minutes. Everybody continues on main in their local bench-project from this morning (see "Before you start" in exercises/pytest/README.md). Their pre-commit hooks now lint and format the test files too. Then task 1 and 2. Walk around during task 2 and ask people what the docstring of classify says before they look at the code. Task 3 is for the fast ones.
 -->
 
 ---
@@ -393,5 +393,5 @@ layout: statement
 </style>
 
 <!--
-About 25 minutes. Task 3 finds the third bug: summarize_folder reads every file, so notes.txt shows up as a log. Make sure everybody pushes add-tests and completes the pull request at the end, even with unfinished tasks: the pipeline part starts from main. Participants who are far behind can copy the tests from solutions/bench-project/tests.
+About 25 minutes. Task 3 finds the third bug: summarize_folder reads every file, so notes.txt shows up as a log. Make sure everybody commits their tests at the end, even with unfinished tasks: the pipeline part starts from main. Participants who are far behind can copy the tests from solutions/bench-project/tests.
 -->

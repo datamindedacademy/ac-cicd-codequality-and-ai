@@ -47,7 +47,7 @@ Result: the validation run of the pull request shows two jobs, **Lint and format
 
 ### Task 2: a pull request that must wait
 
-Make a branch `change-alarm-limit`. On it, change the default `alarm_bar` of `classify` in `readings.py` from 8.5 to 9.0, as if a colleague read a newer datasheet, but leave the tests as they are. Commit and push. If your pre-push hook from this morning stops you, that is the hook doing its job: push with `git push --no-verify` this once. Open a pull request.
+Make a branch `change-alarm-limit`. On it, change the default `alarm_bar` of `classify` in `readings.py` from 8.5 to 9.0, as if a colleague read a newer datasheet, but leave the tests as they are. Commit, push, and open a pull request.
 
 Look at the pull request: which job failed, which test, and can you complete it? Then decide who is right. Suppose the datasheet is right: update the tests in a second commit on the same branch, push, and watch the pull request update itself. Complete it after the approval.
 

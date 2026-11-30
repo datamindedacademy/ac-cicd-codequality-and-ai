@@ -8,7 +8,7 @@ title: Backup - Working with AI
 <!--
 Backup, not part of the planned day: use it when there is time left at the end, or when the group asks about Copilot. On day 1 many participants turned Copilot's suggestions off because they could not judge them; this part is about getting answers you can judge.
 
-The material follows Dataminded Academy's own AI courses: Context Engineering, the AI-Assisted Coding Workshop, Agentic SDLC and Agentic AI Foundations (all on the Knowledge Hub). The last slide points to them. The optional exercise is exercises/ai, with a complete example skill for the bench project.
+The material follows Dataminded Academy's own AI courses: Context Engineering, the AI-Assisted Coding Workshop, Agentic SDLC and Agentic AI Foundations (all on the Knowledge Hub). The optional exercise is exercises/ai, with a complete example skill for the bench project.
 -->
 
 ---
@@ -337,38 +337,4 @@ layout: statement
 
 <!--
 Optional, for when the group is ahead or as homework. Task 1 uses the example skill to add MPa. Task 2 builds the same feature twice, "add the standard deviation to summarize": once from a bare prompt and once from a spec and tests written first. The bare prompt hides real choices: sample or population standard deviation, and what to do with one value. Ask participants which of those Copilot decided for them without saying so. Task 3 is writing a skill for their own work. Copilot agent mode is needed; participants without a licence pair up.
--->
-
----
-layout: default
-label: Backup · AI
----
-
-# Learn more at <span class="dm-accent">Dataminded Academy</span>
-
-<div class="grid-2 mt-2">
-<DmInfoCard icon="i-mdi-puzzle-outline" title="Context Engineering">
-
-A day on context, memory and progressive disclosure: build an MCP server, a skill and a RAG pipeline
-
-</DmInfoCard>
-<DmInfoCard icon="i-mdi-laptop" icon-tone="navy" title="AI-Assisted Coding Workshop">
-
-GitHub Copilot and Claude Code on real engineering work, and how to review what they produce
-
-</DmInfoCard>
-<DmInfoCard icon="i-mdi-compass-outline" icon-tone="navy" title="Agentic SDLC">
-
-Where agents speed up the lifecycle, specs and tests up front, and a repo set up for agents
-
-</DmInfoCard>
-<DmInfoCard icon="i-mdi-robot-outline" title="Agentic AI Foundations">
-
-What an agent really is: build a small one yourself and watch every call to the model
-
-</DmInfoCard>
-</div>
-
-<!--
-All four are Dataminded Academy courses. Context Engineering is the deep version of this backup section. The AI-Assisted Coding Workshop is the practical next step for people who want to use Copilot daily. Agentic SDLC is for teams that want agents in how they build software, with the gates participants built today. Agentic AI Foundations explains what happens inside, for the curious. For a short start: the TechEx episode "From Prompts to Agents: AI Agent Skills in Claude Code" (25 minutes, on YouTube) shows skills in practice.
 -->

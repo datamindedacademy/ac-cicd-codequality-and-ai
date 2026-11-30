@@ -24,7 +24,7 @@ After the merge your branch is finished. Delete it on your laptop and on the rem
 
 A merge or pull that makes a merge commit opens an editor for the message. Save and close it (in VS Code: close the tab), or give the message on the command line.
 
-In this training the shared `main` accepts direct pushes from everyone. Real teams protect `main` and use pull requests: they come this afternoon.
+In this training the shared `main` accepts direct pushes from everyone.
 
 ## Before you start
 

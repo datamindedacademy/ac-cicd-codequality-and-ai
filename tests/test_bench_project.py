@@ -103,8 +103,6 @@ def test_solution_pre_commit_config():
     hooks = {hook["id"]: hook for repo in config["repos"] for hook in repo["hooks"]}
     assert hooks["ruff-check"]["entry"] == "uv run ruff check --fix"
     assert hooks["ruff-format"]["entry"] == "uv run ruff format"
-    assert hooks["pytest"]["stages"] == ["pre-push"]
-    assert config["default_stages"] == ["pre-commit"]
 
 
 def test_lockfile_uses_public_pypi_only():
@@ -136,9 +134,40 @@ def test_exercise_pipeline_matches_solution_lint_job():
 
 
 def test_exercise_folders_exist():
-    counts = {"code-quality": 2, "pytest": 3, "pipelines": 2}
+    counts = {"code-quality": 1, "pytest": 3, "pipelines": 2}
     for folder, count in counts.items():
         readmes = sorted((ROOT / "exercises" / folder).glob("0*/README.md"))
         assert len(readmes) == count, folder
         for readme in readmes:
             assert readme.read_text().startswith("# 0"), readme
+
+
+# The project at the end of each exercise, in order. Each one builds on the one before.
+SNAPSHOTS = [
+    ("solutions/code-quality/01-ruff/bench-project", 6, set(BUG_FINDERS)),
+    ("solutions/pytest/01-first-tests/bench-project", 18, None),
+    ("solutions/pytest/02-parametrize/bench-project", 90, None),
+    ("solutions/pytest/03-fixtures-and-files/bench-project", 95, None),
+    ("solutions/pipelines/01-format-check-and-policies/bench-project", 95, None),
+]
+
+
+def test_snapshots_pass_their_own_tests_and_ruff(tmp_path):
+    for i, (folder, count, _) in enumerate(SNAPSHOTS):
+        project = ROOT / folder
+        results = run_pytest(project, project, tmp_path / f"report-{i}.xml")
+        assert len(results) == count, folder
+        assert all(results.values()), folder
+        assert ruff(project, tmp_path / f"check-{i}", "check").returncode == 0, folder
+        assert ruff(project, tmp_path / f"format-{i}", "format", "--check").returncode == 0, folder
+
+
+def test_ruff_snapshot_still_has_the_four_bugs(tmp_path):
+    results = run_pytest(SOLUTION, ROOT / SNAPSHOTS[0][0], tmp_path / "report.xml")
+    failed = {name for name, ok in results.items() if not ok}
+    assert failed == BUG_FINDERS
+
+
+def test_pipeline_snapshot_is_the_lint_job_only():
+    pipeline = yaml.safe_load((ROOT / SNAPSHOTS[-1][0] / "azure-pipelines.yml").read_text())
+    assert [job["job"] for job in pipeline["jobs"]] == ["lint"]

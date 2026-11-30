@@ -1,0 +1,26 @@
+# azure-pipelines.yml
+trigger:
+  branches:
+    include:
+      - main
+
+pool:
+  vmImage: ubuntu-latest
+
+jobs:
+  - job: lint
+    displayName: Lint and format
+    steps:
+      - script: |
+          curl -LsSf https://astral.sh/uv/install.sh | sh
+          echo "##vso[task.prependpath]$HOME/.local/bin"
+        displayName: Install uv
+
+      - script: uv sync --locked
+        displayName: Install Python and the packages from uv.lock
+
+      - script: uv run ruff check .
+        displayName: ruff check
+
+      - script: uv run ruff format --check .
+        displayName: ruff format --check

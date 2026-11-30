@@ -24,20 +24,20 @@ From the trainer of day 1:
 |---|---|---|
 | 09:00 | Welcome, setup check, clone the course repo, Azure DevOps sign-in in the browser | slides part 00 |
 | 09:15 | Git on Azure DevOps, break around 10:10 | slides parts 01 to 04, `exercises/git`, see its TRAINER.md |
-| 11:15 | Push the bench project to `bench-<name>` together on screen, then ruff and pre-commit | slides part 05, `exercises/code-quality` |
+| 11:15 | Copy the bench project and `git init` it together on screen, then the ruff and pre-commit exercise | slides part 05, `exercises/code-quality` |
 | 12:00 | Lunch | |
 | 12:45 | Why test, then pytest exercises 01 to 03 | slides parts 06, 07, `exercises/pytest` |
 | 14:30 | Break | |
-| 14:45 | Pull requests, branch policies and pipelines: exercises 01 and 02 | slides part 08, `exercises/pipelines` |
+| 14:45 | Push the bench project to `bench-<name>` together on screen, then pull requests, branch policies and pipelines: exercises 01 and 02 | slides part 08, `exercises/pipelines` |
 | 16:15 | Wrap-up | slides part 09 |
-| | Backup if there is time: skills, context and prompting; ty and mocks | slides parts 10, 11, `exercises/ai` |
+| | Backup if there is time: context engineering, skills and prompting | slides part 10, `exercises/ai` |
 
-The morning is tight: the code-quality block has 45 minutes for the bench project setup and two exercises. Pre-commit exercise 02 may finish right after lunch. Make sure everybody has the bench project in their repository before lunch: everything in the afternoon builds on it.
+The code-quality block has 45 minutes for the bench project setup (one minute: copy and `git init`, no remote) and one exercise. Make sure everybody has a local `bench-project` with a commit before lunch: everything in the afternoon builds on it.
 
 **If the day runs late**, in this order:
 
 1. Skip the last, harder task of every exercise. Nothing later depends on one.
-2. Do pre-commit task 2 (hooks from GitHub) as a demo only.
+2. Do task 4 of the ruff exercise (format on save) as a demo only.
 3. Make pytest exercise 03 a demo, and let people copy `solutions/bench-project/tests` into their repository before the pipeline part.
 4. Never drop pipelines exercises 01 and 02: a reviewed pull request, branch policies, a required pipeline, and a pull request that cannot be completed are the end goal of the day.
 
@@ -58,11 +58,11 @@ The free grant runs **one job at a time**. With ten participants pushing at once
 
 Check the current terms and prices on the Microsoft pricing page when you request: they changed before.
 
-### Personal repositories, from the end of the morning
+### Personal repositories, for the pipelines part
 
 The shared training repository of the Git block keeps **no branch policy** all day: in the morning participants push to its `main` directly. Pull requests and branch policies happen in the afternoon, on each participant's own `bench-<name>` repository.
 
-1. In the training project, create one **empty** repository per participant: `bench-<first-name>`, lowercase. Leave README and `.gitignore` off: participants push the bench project into it as their first step.
+1. In the training project, create one **empty** repository per participant: `bench-<first-name>`, lowercase. Leave README and `.gitignore` off: participants push their local bench project into it at the start of the pipelines part.
 2. Participants are Contributors (see the Git guide), so they can open and review each other's repositories: in the pipeline exercises neighbours approve each other's pull requests. On their own `bench-<name>` repository, give each participant the **Edit policies** permission, so they can add the branch policies in pipelines exercise 01 (Project settings > Repositories > the repository > Security). Do not give them **Bypass policies when pushing** or **when completing pull requests**, or task 3 of that exercise will not be refused.
 3. Check that Contributors can create pipelines in the project (Project settings > Pipelines settings, and the Security of **Pipelines > All pipelines**).
 4. With two participant-level accounts, do the afternoon once end to end: push the bench project, create the pipeline from the YAML in pipelines exercise 01, add the reviewer and build validation policies, open a pull request with a formatting error and one with a failing test, and see **Complete** blocked until the run is green and the other account approved.
@@ -83,7 +83,7 @@ If you show the AI backup, try the example skill (`exercises/ai/example-skill`) 
 
 ## The bench project
 
-`exercises/bench-project` is the starting point that every participant pushes to their own repository at the end of the morning. It was "written by a colleague in a hurry": it runs and its six tests pass, but ruff has findings and the code has four real bugs.
+`exercises/bench-project` is the starting point that every participant copies to a local repository at the end of the morning, and pushes to their own `bench-<name>` repository at the start of the pipelines part. It was "written by a colleague in a hurry": it runs and its six tests pass, but ruff has findings and the code has four real bugs.
 
 For the morning (ruff exercise 01):
 
@@ -128,6 +128,5 @@ These are written from documentation and memory, not tested on the Academy organ
 
 - The exact labels in the Azure DevOps web pages used in the exercises: the pipeline creation wizard, the build validation dialog, the pull request Complete dialog and its merge types.
 - That a Contributor with **Edit policies** on a repository can add the reviewer and build validation policies there.
-- That the pre-commit hooks from GitHub (pre-commit exercise 02, task 2) download through Zscaler on a managed laptop. The local ruff hooks need no download.
 - That `curl -LsSf https://astral.sh/uv/install.sh | sh` installs uv into `$HOME/.local/bin` on the `ubuntu-latest` image.
 - The open points listed in `exercises/git/TRAINER.md`.

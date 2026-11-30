@@ -1,0 +1,17 @@
+# pre-commit runs these hooks on the staged files before every commit.
+# Reference solution for exercises/code-quality/01-ruff, task 3.
+# ruff comes from the project itself, so the hooks use the version in uv.lock,
+# the same one as `uv run ruff` and the pipeline.
+repos:
+  - repo: local
+    hooks:
+      - id: ruff-check
+        name: ruff check
+        entry: uv run ruff check --fix
+        language: system
+        types: [python]
+      - id: ruff-format
+        name: ruff format
+        entry: uv run ruff format
+        language: system
+        types: [python]

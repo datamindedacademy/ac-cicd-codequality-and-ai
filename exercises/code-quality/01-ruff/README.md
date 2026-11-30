@@ -1,10 +1,10 @@
-# 01 - ruff
+# 01 - ruff and pre-commit
 
-**Words to use:** linter, formatter, rule, rule code, finding, autofix, `pyproject.toml`, format on save.
+**Words to use:** linter, formatter, rule, rule code, finding, autofix, `pyproject.toml`, Git hook, pre-commit, format on save.
 
 ## Goal
 
-Lint and format the bench project with ruff, choose its rules in `pyproject.toml`, and let VS Code apply them on every save.
+Lint and format the bench project with ruff, choose its rules in `pyproject.toml`, and run the same checks at every commit with pre-commit.
 
 ## Why this matters
 
@@ -32,11 +32,30 @@ line-length = 100
 extend-select = ["E"]   # the defaults, plus the pycodestyle errors
 ```
 
+- **pre-commit** (from the setup manual: check it with `pre-commit --version`) runs checks before every commit, on the files you are committing. When a check fails or changes a file, the commit stops: look at the change, `git add` it, and commit again. The checks are listed in `.pre-commit-config.yaml` in the root of the project. This one runs the ruff of `uv.lock`:
+
+```yaml
+repos:
+  - repo: local
+    hooks:
+      - id: ruff-check
+        name: ruff check
+        entry: uv run ruff check --fix
+        language: system
+        types: [python]
+      - id: ruff-format
+        name: ruff format
+        entry: uv run ruff format
+        language: system
+        types: [python]
+```
+
+- `pre-commit install` connects that file to Git, once per clone.
 - The VS Code extension **Ruff** (`charliermarsh.ruff`, from the setup manual) shows findings as you type, and can fix and format on save. Settings for one project go in `.vscode/settings.json` in that project, so they are committed and shared.
 
 ## Tasks
 
-Work in `bench-project`, on the branch `code-quality`.
+Work in `bench-project`, on `main`. See the README of this folder for how to set it up.
 
 ### Task 1: lint and format
 
@@ -54,15 +73,21 @@ At least one new finding cannot be fixed automatically. Find out with `uv run ru
 
 Result: `uv run ruff check .` and `uv run ruff format --check .` both pass with your settings, and the change to `pyproject.toml` is committed together with the changes it caused.
 
-### Task 3: format on save, for the whole team
+### Task 3: the checks at every commit
+
+Add `.pre-commit-config.yaml` from the Background to the root of `bench-project`, commit it, and install the hooks. Then add a badly formatted line to a Python file and try to commit it.
+
+Result: the first attempt stops with `ruff format...Failed` and `files were modified by this hook`. After `git add`, the second attempt succeeds, and the committed line is formatted.
+
+### Task 4: format on save, for the whole team
 
 This one is much harder.
 
 Make VS Code format a Python file with ruff and fix what ruff can fix, every time you save, in this project only. Put the settings in the project, not in your user settings, so a colleague who clones the repository gets the same behaviour.
 
-Prove it: in one file, swap two import lines, add an unused import and break the indentation of a dictionary. Save, and check that it was all repaired. Then merge your branch into `main` from the command line, as in Git exercise 05, and push `main`.
+Prove it: in one file, swap two import lines, add an unused import and break the indentation of a dictionary. Save, and check that it was all repaired.
 
-Result: `.vscode/settings.json` is committed, saving repairs the file, and `main` on Azure DevOps has your changes.
+Result: `.vscode/settings.json` is committed, and saving repairs the file.
 
 ## Open question
 

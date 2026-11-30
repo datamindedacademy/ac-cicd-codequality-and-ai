@@ -1,5 +1,5 @@
 ---
-theme: dataminded
+theme: ./theme
 title: CI/CD, Code Quality and AI
 info: Git on Azure DevOps, unit tests with pytest, and pipelines that run them on every pull request. Day 3 of the Python Programming and Data Analysis training for Atlas Copco. Dataminded Academy.
 fonts:
@@ -54,8 +54,4 @@ src: ./parts/09-wrap-up.md
 
 ---
 src: ./parts/10-backup-ai.md
----
-
----
-src: ./parts/11-backup.md
 ---

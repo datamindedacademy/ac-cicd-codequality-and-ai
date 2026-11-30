@@ -15,7 +15,7 @@ dev = [
 [tool.ruff]
 line-length = 100
 # The bench project has its own ruff settings in its own pyproject.toml.
-extend-exclude = ["exercises/bench-project", "solutions/bench-project"]
+extend-exclude = ["exercises/bench-project", "solutions/bench-project", "solutions/*/*/bench-project"]
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "UP", "B"]
@@ -26,4 +26,4 @@ testpaths = ["tests"]
 [tool.uv.workspace]
 # The bench project is a separate project that participants copy to their own
 # repository. Keep uv from treating it as part of this one.
-exclude = ["exercises/bench-project", "solutions/bench-project"]
+exclude = ["exercises/bench-project", "solutions/bench-project", "solutions/*/*/bench-project"]

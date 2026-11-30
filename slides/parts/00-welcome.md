@@ -119,7 +119,7 @@ A pipeline that runs ruff and pytest, and blocks the merge when one fails. Keeps
 </div>
 
 <!--
-These are the end goals of today. We tick them off in the wrap-up. They are the ones from the training proposal for day 3, minus what we move to a later moment: type checking with ty, and coding agents. Those are in the backup slides, with skills and prompting tips if there is time at the end.
+These are the end goals of today. We tick them off in the wrap-up. They are the ones from the training proposal for day 3, minus what we move to a later moment: type checking with ty, which we only mention, and coding agents, which are in the AI backup slides with skills and prompting tips if there is time at the end.
 -->
 
 ---
