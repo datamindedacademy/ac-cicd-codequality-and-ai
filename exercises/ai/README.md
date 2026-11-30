@@ -21,6 +21,8 @@ Some work is a process, not a calculation: add a unit the way the team agreed, p
 - A prompt alone leaves gaps, and an agent fills every gap with a guess, without telling you. A **spec** (what exactly should happen) and **tests written before the code** leave nothing to guess, and define "done" as something a machine can check.
 - One task per chat. When a chat goes wrong, start a new one with a better first message instead of correcting it ten times.
 
+What to expect per task, and answers, are in `solutions/ai/README.md` of the course repository.
+
 ## Tasks
 
 ### Task 1: use the example skill

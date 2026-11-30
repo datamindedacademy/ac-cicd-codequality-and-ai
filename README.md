@@ -29,7 +29,7 @@ writes or proposes.
 | --- | --- |
 | [`exercises/git/`](exercises/git/) | Git exercises, with a script that prepares a practice repository |
 | [`exercises/bench-project/`](exercises/bench-project/) | The small Python project you clean up, test and check in a pipeline |
-| [`exercises/code-quality/`](exercises/code-quality/) | ruff and pre-commit exercises on the bench project |
+| [`exercises/code-quality/`](exercises/code-quality/) | ruff and pre-commit exercise on the bench project |
 | [`exercises/pytest/`](exercises/pytest/) | pytest exercises on the bench project |
 | [`exercises/pipelines/`](exercises/pipelines/) | Branch policy and Azure Pipelines exercises on the bench project |
 | [`exercises/ai/`](exercises/ai/) | Optional: skills and prompts for Copilot |

@@ -14,7 +14,7 @@ By the end you can: write a unit test for an existing function, run the test sui
 
 ## Before you start
 
-You need your local `bench-project` from this morning, with the ruff changes committed. If you did not get that far, follow "Before you start" in `exercises/code-quality/README.md` first, and copy `pyproject.toml` and `.pre-commit-config.yaml` from `solutions/bench-project/` of the course repository.
+You need your local `bench-project` from this morning, with the ruff changes committed. If you did not get that far, follow "Before you start" in `exercises/code-quality/README.md` first, and copy `pyproject.toml` and `.pre-commit-config.yaml` from `solutions/code-quality/01-ruff/bench-project/` of the course repository.
 
 Work on `main` in `bench-project`, and commit after each task. Your pre-commit hooks run on every commit, so your test files get linted and formatted too.
 
@@ -25,7 +25,7 @@ Work on `main` in `bench-project`, and commit after each task. Your pre-commit h
 - **No hints**: use the Background section, the slides, the [pytest documentation](https://docs.pytest.org) or Copilot.
 - **Open question**: goes beyond today. Try it, or bring it to the trainer.
 
-A reference solution is in `solutions/bench-project/` of the course repository. Try first, then look.
+Solutions are in `solutions/pytest/` of the course repository: a README with the tests and answers per task, and per exercise the project as it should look at the end, for example `01-first-tests/bench-project/`. Try first, then look.
 
 ## How to run the tests
 

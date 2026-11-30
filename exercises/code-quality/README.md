@@ -33,7 +33,7 @@ That is all: no remote yet. Commit on `main` as you go. From here on, work in th
 - **No hints**: use the Background section, the slides, the [ruff documentation](https://docs.astral.sh/ruff/), the [pre-commit documentation](https://pre-commit.com) or Copilot.
 - **Open question**: goes beyond today. Try it, or bring it to the trainer.
 
-A reference solution is in `solutions/bench-project/` of the course repository: `pyproject.toml`, `.pre-commit-config.yaml` and `.vscode/settings.json`. Try first, then look.
+Solutions are in `solutions/code-quality/` of the course repository: a README with the commands and answers per task, and the project as it should look at the end, in `01-ruff/bench-project/`. Try first, then look.
 
 ## Using Copilot
 

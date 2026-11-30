@@ -13,7 +13,7 @@ By the end you can: get a change into `main` with a reviewed pull request, prote
 
 ## Before you start: put your project on Azure DevOps
 
-You need your local `bench-project` with your tests committed on `main`. If you did not get that far, copy `solutions/bench-project/tests` from the course repository and commit them.
+You need your local `bench-project` with your tests committed on `main`. If you did not get that far, copy the `tests` folder from `solutions/pytest/03-fixtures-and-files/bench-project/` of the course repository and commit it.
 
 The trainer created an empty repository for you on Azure DevOps, called `bench-<your-name>`. Connect your project to it and push `main`, as in Git exercise 04:
 
@@ -35,7 +35,7 @@ Sit next to a neighbour: in these exercises you approve each other's pull reques
 
 The same as this morning: **Words to use**, **Tasks** with a result to reach, and an **Open question**. In these two exercises the YAML is given: the point is the setup in Azure DevOps and proving that it holds. The last task is much harder and optional.
 
-A reference pipeline is in `solutions/bench-project/azure-pipelines.yml` of the course repository.
+Solutions are in `solutions/pipelines/` of the course repository: a README with the steps and answers per task, and the project at the end of exercise 01. The final project of the day, with the complete pipeline, is `solutions/bench-project/`.
 
 ## Using Copilot
 
