@@ -43,7 +43,7 @@ You merge, alone, on your laptop
 </DmColumns>
 
 <!--
-This morning everybody merged into main on their own laptop and pushed. That works, but nobody looked at the change before it reached the version everyone uses. A pull request is the same merge, done by the server, after someone else had a look. It is a feature of Azure DevOps, not of Git: in the race car picture it is part of the car, not the engine. The steps: push your branch as usual, create the pull request in the browser with a title and a description of what and why, a colleague reviews and approves, and you click Complete, which does the merge on the server. Afterwards you pull main as usual. Demo it once on your bench-trainer repository.
+This morning everybody merged into main on their own laptop and pushed. That works, but nobody looked at the change before it reached the version everyone uses. A pull request is the same merge, done by the server, after someone else had a look. It is a feature of Azure DevOps, not of Git. The steps: push your branch as usual, create the pull request in the browser with a title and a description of what and why, a colleague reviews and approves, and you click Complete, which does the merge on the server. Afterwards you pull main as usual. Demo it once on your bench-trainer repository.
 -->
 
 ---
@@ -103,7 +103,7 @@ label: 8 · Branch policies
 </style>
 
 <!--
-Back to the race car from this morning: the pipeline is the scrutineering every car passes before it may race, and the branch policies are the race rules that nobody can skip. Each layer catches different things at a different speed. The hook is fast and personal, but anyone can skip it or forget to install it. The pipeline runs on the server for every pull request, so nobody can skip it. The reviewer is slow, but sees what no tool sees: is this the right change at all? Participants now put these rules on their own repository: a reviewer from the pull request slides, and the pipeline as a second requirement.
+Each layer catches different things at a different speed. The hook is fast and personal, but anyone can skip it or forget to install it. The pipeline runs on the server for every pull request, so nobody can skip it. The reviewer is slow, but sees what no tool sees: is this the right change at all? Participants now put these rules on their own repository: a reviewer from the pull request slides, and the pipeline as a second requirement.
 -->
 
 ---

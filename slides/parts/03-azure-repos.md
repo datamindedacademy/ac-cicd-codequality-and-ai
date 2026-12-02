@@ -9,41 +9,6 @@ layout: default
 label: 3 · Azure Repos
 ---
 
-# Git is the <span class="dm-accent">engine</span>, Azure DevOps is <span class="dm-accent">one car</span> built around it
-
-<div class="race">
-<div class="engine"><div class="i-mdi-engine-outline ico" /><b>Git</b><span>the engine: commits, branches, merges, history</span><em>free, runs on your laptop, works without internet</em></div>
-<div class="cars">
-<div class="car now"><div class="i-mdi-car-sports ico" /><b>Azure DevOps</b><span>Repos, pull requests, Pipelines, Boards</span><em>used at Atlas Copco</em></div>
-<div class="car"><div class="i-mdi-car-sports ico" /><b>GitHub</b><span>pull requests, Actions, Issues</span></div>
-<div class="car"><div class="i-mdi-car-sports ico" /><b>GitLab</b><span>merge requests, CI/CD, Issues</span></div>
-</div>
-</div>
-
-<p class="note">Same engine, so the same <code>git</code> commands everywhere. Only the dashboard differs: the web pages, the buttons, the names.</p>
-
-<style>
-.race { display: grid; grid-template-columns: 1fr 1.6fr; gap: 22px; align-items: stretch; margin-top: 14px; }
-.engine, .car { display: flex; flex-direction: column; gap: 4px; padding: 14px 16px; border-radius: 10px; background: var(--dm-surface); color: var(--dm-premium); font-size: 14px; }
-.engine { justify-content: center; border-left: 6px solid var(--dm-premium); }
-.engine b { font-size: 24px; }
-.cars { display: flex; flex-direction: column; gap: 8px; }
-.car b { font-size: 17px; }
-.car.now { background: var(--dm-connecting); color: #fff; }
-.ico { font-size: 30px; color: var(--dm-connecting); }
-.car.now .ico { color: #fff; }
-.engine em, .car em { font-style: normal; font-weight: 600; font-size: 13px; opacity: 0.85; }
-</style>
-
-<!--
-People mix up Git and GitHub, or Git and Azure DevOps, all the time. Use the race car. Git is the engine: it does the real work of versioning, it runs on your laptop, and everything this morning so far used only the engine, without any website. GitHub, Azure DevOps and GitLab are different cars built around that same engine. Each adds a body and a dashboard: a place to store the shared copy, a web page to browse it, pull requests, and extras such as pipelines and boards. This morning we only use the shared copy; pull requests and pipelines come this afternoon. Because the engine is the same, git clone, push and pull work identically on all three; only the dashboard differs, so a tutorial that shows GitHub screens still teaches you the right Git commands. Atlas Copco drives the Azure DevOps car.
--->
-
----
-layout: default
-label: 3 · Azure Repos
----
-
 # <span class="dm-accent">Clone</span> copies the repository and its history
 
 ```powershell
